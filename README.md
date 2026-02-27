@@ -1,4 +1,4 @@
-# Temporal Connection Pool Replay Test
+# Temporal Connections During Replay
 
 A minimal TypeScript demo that shows what happens to a simulated database connection pool when a Temporal worker crashes mid-workflow and another worker replays the history.
 

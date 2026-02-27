@@ -1,5 +1,5 @@
 {
-  "name": "temporal-connection-pools",
+  "name": "temporal-connections-during-replay",
   "version": "1.0.0",
   "private": true,
   "scripts": {
